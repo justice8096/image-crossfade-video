@@ -1,0 +1,13 @@
+{
+  "name": "image-crossfade-video",
+  "version": "1.0.0",
+  "description": "Helps Claude plan and write the ffmpeg command or code that turns a sequence of images into a video with crossfade transitions.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/image-crossfade-video",
+  "repository": "https://github.com/justice8096/image-crossfade-video",
+  "keywords": ["video", "ffmpeg", "slideshow", "crossfade", "images"]
+}
