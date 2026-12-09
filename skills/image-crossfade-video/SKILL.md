@@ -1,6 +1,6 @@
 ---
 name: image-crossfade-video
-description: Generate crossfade transition videos from a sequence of images using sharp and ffmpeg
+description: "Generate crossfade transition videos from a sequence of images using sharp and ffmpeg"
 version: 0.1.0
 ---
 
